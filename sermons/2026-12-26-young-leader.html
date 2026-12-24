@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light only">
+<title>삶으로 드리는 예배: 소제 Ⅱ · 소그룹 인도자용</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Serif+Hebrew:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--bg:#FFFAF0;--line:#EADCC0;--ink:#17233A;--muted:#55627A;--gold:#F2A516;--gold-ink:#A86400;--coral:#FF6F61;--teal:#0FA3A3;--teal-ink:#08777A;--violet:#6E56E8;--violet-soft:#EFEBFF;--teal-soft:#E2F8F5;
+--fd:'Gowun Batang','Noto Serif KR',serif;--fb:'Pretendard Variable',Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--fb);color:var(--ink);font-size:15.5px;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;
+background:radial-gradient(900px 480px at 90% -10%,#FFDDA0 0%,rgba(255,221,160,0) 62%),radial-gradient(800px 560px at -10% 40%,#D6F4EF 0%,rgba(214,244,239,0) 60%),var(--bg)}
+.topbar{padding:12px 20px;background:rgba(255,255,255,.75);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.topbar a{color:var(--teal-ink);font-weight:600;font-size:14px;text-decoration:none}
+.topbar button{font:inherit;font-size:13px;font-weight:700;border:1.5px solid var(--ink);background:#fff;color:var(--ink);border-radius:999px;padding:4px 14px;cursor:pointer}
+.sheet{max-width:780px;margin:0 auto;padding:28px 16px 56px}
+h1,h2,h3{font-family:var(--fd);margin:0;line-height:1.3}
+p{margin:0}
+.cover{padding:8px 0 18px;border-bottom:2px solid var(--ink);margin-bottom:22px}
+.badge{display:inline-block;font-size:13px;font-weight:800;color:#fff;border-radius:999px;padding:4px 14px;margin-bottom:10px}
+.badge.lead{background:var(--violet)}.badge.mem{background:var(--teal)}
+.kick{font-size:12.5px;font-weight:800;letter-spacing:2px;color:var(--gold-ink)}
+.cover h1{font-size:clamp(30px,6.6vw,42px);margin:4px 0}
+.sub{color:var(--muted);font-size:14px}
+.intro{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:20px}
+section{margin-bottom:26px}
+section>h2{display:flex;align-items:center;gap:10px;font-size:22px;margin-bottom:10px;flex-wrap:wrap}
+section>h2 small{font-family:var(--fb);font-size:13px;color:var(--muted);font-weight:600}
+.n{display:inline-flex;width:30px;height:30px;border-radius:9px;align-items:center;justify-content:center;color:#fff;font-family:var(--fb);font-size:15px;font-weight:800;flex:none}
+.c1{background:var(--gold)}.c2{background:var(--coral)}.c3{background:var(--violet)}.c4{background:var(--teal)}.c5{background:var(--ink)}
+h3{font-size:16.5px;margin:14px 0 6px;color:var(--gold-ink)}
+ol{margin:0;padding-left:22px}
+li{margin-bottom:12px}
+.qt{font-weight:600}
+.ln{margin-top:6px;background:var(--violet-soft);border-left:3px solid var(--violet);border-radius:8px;padding:8px 12px;font-size:14.5px}
+.ln b{color:var(--violet);margin-right:6px}
+.lines span{display:block;height:28px;border-bottom:1px solid #D9CBB0}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:14.5px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#FFF1D2;font-weight:800}
+td.gk{font-family:"Noto Serif Hebrew","Times New Roman",serif;font-size:21px;line-height:1.4}
+td.fill{height:40px}
+.kr{display:block;font-family:var(--fb);font-style:normal;font-size:13px;color:var(--muted)}
+.box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:22px}
+.box h2{font-size:20px;margin-bottom:8px}
+.plan td:nth-child(2){white-space:nowrap}
+.tips{margin:10px 0 0;padding-left:18px;font-size:14.5px}
+.tips li{margin-bottom:4px}
+.checks{list-style:none;padding:0;margin:8px 0 14px}
+.checks li{display:flex;gap:10px;align-items:flex-start;margin-bottom:8px}
+.cb{flex:none;width:16px;height:16px;border:1.8px solid var(--ink);border-radius:4px;margin-top:5px}
+.blank{display:inline-block;min-width:240px;border-bottom:1px solid #D9CBB0;height:20px;vertical-align:bottom}
+.prayer{background:linear-gradient(120deg,#FFF1C2,#E2F8F5);border-radius:16px;padding:16px 20px}
+.prayer .pl{font-size:12.5px;font-weight:800;letter-spacing:2px;color:var(--gold-ink);margin-bottom:4px}
+.prayer p:last-child{font-family:var(--fd);font-size:16px;line-height:1.9}
+.song{background:#fff;border:1.5px solid var(--gold);border-radius:16px;padding:14px 18px;margin-bottom:12px}
+.song .pl{font-size:12.5px;font-weight:800;letter-spacing:2px;color:var(--gold-ink)}
+.song h3{font-size:20px;color:var(--ink);margin:2px 0 4px}
+.next{margin-top:12px;font-size:14.5px;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:13px;padding-top:16px;border-top:1px solid var(--line)}
+@media (max-width:520px){.blank{min-width:150px}td.gk{white-space:normal}}
+@media print{
+  @page{size:A4;margin:14mm 14mm 16mm}
+  body{background:#fff;font-size:12.5pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .topbar,footer{display:none}.sheet{padding:0;max-width:none}
+  .box,li,table,.prayer,.keepblk,.song{break-inside:avoid}
+  h2,h3{break-after:avoid}
+}
+</style></head><body>
+<div class="topbar"><a href="2026-12-26-young.html">← 설교 노트로</a><span><a href="2026-12-26-young-group.html">청년용 교재 →</a> &nbsp;<button type="button" onclick="window.print()">인쇄 · PDF 저장</button></span></div>
+<main class="sheet">
+<header class="cover"><span class="badge lead">인도자용</span>
+<p class="kick">서산중앙성결교회 청년부 · 소그룹 성경공부</p><h1>삶으로 드리는 예배: 소제 Ⅱ</h1><p class="sub">레위기 2:4–13 · 2026.12.26</p></header>
+<section class="box"><h2>진행 안내</h2>
+<p>목표: 하나님께서 주신 일상이 하나님께 드리는 예배가 됨을 발견하고, 결과를 기다리는 시간에도 언약에 신실하신 하나님을 신뢰하며, 이번 주에 감당할 일 하나와 섬길 사람 한 명을 정합니다.</p>
+<table class="plan" style="margin-top:10px"><thead><tr><th>단계</th><th>시간</th><th>내용</th></tr></thead><tbody>
+<tr><td>1. 마음 열기</td><td>10분</td><td>내가 하루를 보내는 자리와 손에 쥐는 도구 나누기</td></tr>
+<tr><td>2. 본문 관찰</td><td>15분</td><td>레 2:4–13을 읽고 무엇이 적혀 있는지 찾기</td></tr>
+<tr><td>3. 해석</td><td>15분</td><td>일상의 도구 · 아삽의 깨달음 · 누룩과 꿀 · 언약의 소금</td></tr>
+<tr><td>4. 적용과 나눔</td><td>15분</td><td>내 손에 들린 것과 기다리는 마음 돌아보기</td></tr>
+<tr><td>5. 찬양·기도와 실천</td><td>5분</td><td>「오 신실하신 주」 찬양, 일 하나와 사람 한 명 정하고 기도하기</td></tr></tbody></table>
+<ul class="tips"><li><b>준비물</b> 성경, 필기도구, 청년용 교재, 12.26 설교 노트(홈페이지)</li>
+<li><b>인도 원칙</b> 인도자 참고는 정답을 읽어 주라는 뜻이 아닙니다. 청년들이 먼저 말하게 하고 정리할 때 쓰세요.</li>
+<li><b>살펴 주세요</b> 취업, 시험, 관계의 결과를 기다리는 청년이 있을 수 있습니다. 결과를 먼저 묻지 말고, 말하고 싶은 만큼만 나누어도 된다고 알려 주세요.</li>
+<li><b>약속</b> 모임에서 나눈 이야기는 모임 밖에서 하지 않기로 시작 전에 함께 약속합니다.</li>
+<li><b>시간이 부족하면</b> 마음 열기 1번, 관찰 1·3·5번, 해석 2·4·5번, 적용 1·3번을 먼저 다룹니다.</li></ul></section>
+<section><h2><span class="n c1">1</span>마음 열기 <small>10분</small></h2><ol>
+<li><p class="qt">요즘 하루 중 가장 오래 머무는 자리는 어디인가요? 그곳에서 손에 자주 쥐는 물건 하나를 소개해 주세요.</p><div class="ln"><b>인도자 참고</b>노트북, 앞치마, 교재, 운전대처럼 가벼운 대답이면 충분합니다. 뒤에서 이스라엘 백성의 화덕, 철판, 냄비와 연결합니다.</div></li>
+<li><p class="qt">올 한 해 누군가 나를 위해 준비해 준 음식 가운데 기억에 남는 것이 있나요?</p></li>
+<li><p class="qt">오랜만에 만난 사람이 요즘 어떻게 지내는지 물을 때, 어떻게 대답하는 편인가요?</p><div class="ln"><b>인도자 참고</b>설교의 첫 장면입니다. 대답이 망설여졌던 이야기가 나오면 고개를 끄덕이며 들어 주고, 바로 해결책을 말하지 않습니다.</div></li>
+</ol></section>
+<section><h2><span class="n c2">2</span>본문 관찰 <small>15분 · 무엇이 적혀 있나요?</small></h2>
+<h3>첫 번째 읽기 · 화덕과 철판과 냄비 (4–10절)</h3><ol start="1">
+<li><p class="qt">예물을 준비할 때 사용한 도구 세 가지는 무엇인가요? 각각 어떻게 준비했나요? (4–7절)</p><div class="ln"><b>답</b>화덕: 고운 가루에 기름을 섞은 무교병, 기름을 바른 무교전병 · 철판: 누룩 없이 기름을 섞어 부친 뒤 조각으로 나누고 기름을 부음 · 냄비: 고운 가루와 기름을 섞어 만듦</div></li>
+<li><p class="qt">방법은 달랐지만 공통으로 들어간 재료는 무엇인가요?</p><div class="ln"><b>답</b>고운 가루와 기름</div></li>
+<li><p class="qt">예물을 가져온 뒤 어떤 일이 이어지나요? 남은 것은 누구의 몫이 되었고, 하나님은 그것을 무엇이라고 하셨나요? (8–10절)</p><div class="ln"><b>답</b>제사장이 제단으로 가져가 기념할 것을 불사름 · 남은 것은 아론과 그의 아들들의 몫 · 지극히 거룩한 것</div></li>
+</ol>
+<h3>두 번째 읽기 · 누룩과 꿀, 그리고 소금 (11–13절)</h3><ol start="4">
+<li><p class="qt">제단에서 불사르지 못하게 하신 두 가지는 무엇인가요? 그것을 여호와께 드릴 수 있는 때는 언제였나요? (11–12절)</p><div class="ln"><b>답</b>누룩과 꿀 · 처음 익은 것으로는 드릴 수 있었음. 다만 향기로운 냄새를 위하여 제단에 올리지는 않음</div></li>
+<li><p class="qt">13절에 ‘소금’은 몇 번 나오나요? 하나님은 이 소금을 무엇이라고 부르셨나요?</p><div class="ln"><b>답</b>세 번 · 네 하나님의 언약의 소금</div></li>
+</ol>
+<div class="keepblk"><h3>단어 찾기 · 원문으로 보면</h3><ol start="6"><li><p class="qt">원문의 뜻을 설명하고, 청년들이 빈칸을 채우게 합니다.</p>
+<table style="table-layout:fixed"><colgroup><col style="width:28%"><col style="width:28%"><col style="width:44%"></colgroup><thead><tr><th>본문 표현</th><th>원문</th><th>뜻</th></tr></thead><tbody>
+<tr><td>고운 가루 (4절)</td><td class="gk"><span lang="he" dir="rtl">סֹלֶת</span><span class="kr">(소레트)</span></td><td>곱게 빻은 질 좋은 밀가루</td></tr>
+<tr><td>기념할 것 (9절)</td><td class="gk"><span lang="he" dir="rtl">אַזְכָּרָה</span><span class="kr">(아즈카라)</span></td><td>기억하게 하는 몫 · ‘기억하다’에서 온 말</td></tr>
+<tr><td>소금 (13절)</td><td class="gk"><span lang="he" dir="rtl">מֶלַח</span><span class="kr">(멜라흐)</span></td><td>소금 · 언약과 함께 쓰인 말(민 18:19, 대하 13:5)</td></tr>
+<tr><td>언약 (13절)</td><td class="gk"><span lang="he" dir="rtl">בְּרִית</span><span class="kr">(베리트)</span></td><td>하나님께서 세우신 약속의 관계</td></tr>
+</tbody></table></li></ol></div></section>
+<section><h2><span class="n c3">3</span>해석 <small>15분 · 무슨 뜻일까요?</small></h2><ol>
+<li><p class="qt">화덕, 철판, 냄비로도 예물을 준비할 수 있었다는 사실은 우리의 평범한 하루에 대해 무엇을 말해 주나요?</p><div class="ln"><b>인도자 참고</b>식구들의 음식을 만들던 익숙한 도구로 하나님께 드릴 예물을 준비한 모습을 그려 보게 해 주세요. 평소에 쓰던 도구였다는 말은 본문에 직접 나오지 않으므로 그렇게 짐작해 볼 수 있다고 소개합니다. 도구와 방법은 달라도 모두 같은 하나님 앞에 나아갔습니다. 골로새서 3:23과 연결해 정리합니다.</div></li>
+<li><p class="qt">시편 73편 3, 13, 17, 23, 28절을 이어서 읽어 봅시다. 아삽은 무엇 때문에 흔들렸고, 성소에서 무엇을 깨달았나요?</p><div class="ln"><b>인도자 참고</b>아삽은 악인의 형통함을 보며 깨끗하게 살아온 것이 헛되다고 느꼈습니다(3, 13절). 성소에서 그들의 결국을 깨달았고(17절), 주님께서 자기 오른손을 붙들고 계셨음을 고백합니다(23절). 부러워하던 것을 얻었다는 말은 없습니다. 하나님께 가까이함이 복이라는 것을 깨달았습니다(28절).</div></li>
+<li><p class="qt">하나님은 왜 누룩과 꿀을 불사르지 못하게 하셨을까요? 본문이 말하는 것과 말하지 않는 것을 나누어 생각해 봅시다.</p><div class="ln"><b>인도자 참고</b>본문은 이유를 자세히 설명하지 않습니다. 첫 열매의 예물로는 드릴 수 있었으니 누룩과 꿀 자체를 나쁜 것으로 단정하지 않도록 합니다. 누룩을 죄와 연결하는 의견이 나오면 고린도전서 5:6–8의 쓰임임을 알려 주되, 이 본문의 이유로 못 박지는 않습니다. 분명한 것은 드리는 사람이 자기 생각만으로 드릴 것을 정할 수 없었다는 사실입니다.</div></li>
+<li><p class="qt">민수기 18:19와 역대하 13:5를 찾아 읽어 봅시다. ‘언약의 소금’은 하나님이 어떤 분이심을 생각하게 하나요?</p><div class="ln"><b>인도자 참고</b>민수기 18:19는 아론과 그 자손에게 주신 몫을, 역대하 13:5는 다윗과 그 자손에게 주신 왕권을 소금 언약으로 말합니다. 예물에 소금을 치던 백성이 나아간 분은 먼저 그들을 자기 백성으로 삼으시고 언약을 세우신 하나님이십니다. 우리의 정성보다 하나님의 언약이 먼저입니다.</div></li>
+<li><p class="qt">내가 간절히 부탁드린 일과 하나님께서 약속하신 일은 어떻게 다른가요? 히브리서 13:5에서 하나님은 무엇을 약속하셨나요?</p><div class="ln"><b>인도자 참고</b>취업이나 관계의 회복을 위해 얼마든지 기도할 수 있습니다. 구하지 말라는 뜻으로 들리지 않게 해 주세요. 다만 내가 정한 때에 이루어지지 않았다고 해서 하나님께서 약속을 어기신 것은 아닙니다. 히브리서 13:5의 약속은 우리를 버리지도 떠나지도 않으신다는 것입니다. 그 사랑은 로마서 5:8의 십자가에서 확인합니다.</div></li>
+</ol></section>
+<section><h2><span class="n c4">4</span>적용과 나눔 <small>15분 · 내 손에 무엇이 들려 있나요?</small></h2>
+<div class="ln" style="margin-bottom:12px"><b>인도자 참고</b>모든 질문을 다 하지 않아도 됩니다. 2–3개를 골라 깊이 나누세요. 어려운 이야기가 나오면 하나님의 뜻이 있을 것이라는 말로 서둘러 마무리하지 말고, 끝까지 들은 뒤 함께 기도할 제목으로 받아 주세요. 나눔이 끝난 뒤에도 마음이 쓰이는 청년이 있으면 본인에게 먼저 물어보고 목사님께 알려 주세요.</div>
+<ol>
+<li><p class="qt">요즘 다른 사람의 화덕을 바라보느라 놓치고 있던, 하나님께서 내 손에 맡기신 것은 무엇인가요?</p><div class="ln"><b>인도자 참고</b>인도자가 먼저 짧고 솔직하게 자기 이야기를 나누면 청년들이 말하기 쉬워집니다. 거창한 재능이 아니라 오늘 맡은 일과 곁에 있는 사람도 좋은 대답입니다.</div></li>
+<li><p class="qt">함께한 사람의 수고를 알리는 일, 실수를 바로잡는 일, 가족에게 사과하는 일, 도움을 청하고 쉬는 일 가운데 지금 나에게 가장 필요한 것은 무엇인가요?</p><div class="ln"><b>인도자 참고</b>정성을 다한다는 말이 이미 지친 사람을 더 몰아붙이지 않게 해 주세요. 도움을 청하는 일과 쉬는 일에도 정직함과 용기가 필요하다는 점을 꼭 짚어 줍니다.</div></li>
+<li><p class="qt">지금 기다리고 있는 일이 있나요? 그 일에 대해 하나님께 있는 그대로 말씀드리고 싶은 마음을 한두 문장으로 적어 봅시다.</p><div class="ln"><b>인도자 참고</b>적은 내용은 읽지 않아도 됩니다. 속상하다는 고백도 기도입니다. 데살로니가전서 5:16–18에서 기뻐하라는 말씀과 감사하라는 말씀 사이에 기도하라는 말씀이 있음을 함께 봅니다.</div></li>
+<li><p class="qt">요즘 모임에서 보기 어려운 사람이 있나요? 부담을 주지 않으면서 다가갈 수 있는 한 문장을 만들어 봅시다.</p><div class="ln"><b>인도자 참고</b>설교의 예: “이번 주에 저녁 같이 먹을래? 네가 보고 싶어서.” 만나서는 그 친구가 하고 싶은 이야기를 충분히 들어 줍니다. 이 자리에 없는 사람의 사정을 추측하거나 이야기하지 않도록 이끌어 주세요.</div></li>
+</ol></section>
+<section><h2><span class="n c5">5</span>찬양 · 기도와 이번 주 실천 <small>5분</small></h2><p>일 하나와 사람 한 명을 적고, 실천할 것을 하나 골라 다음 모임 때 나눕니다.</p>
+<table style="margin:10px 0 14px"><tbody><tr><th style="width:45%">정직하게 감당할 일 하나</th><td class="fill"></td></tr><tr><th>사랑으로 섬길 사람 한 명</th><td class="fill"></td></tr></tbody></table>
+<ul class="checks">
+<li><span class="cb"></span>아침에 휴대폰을 확인하기 전, 오늘의 기도를 먼저 드리기</li>
+<li><span class="cb"></span>함께한 사람의 수고를 다른 사람 앞에서 말해 주기</li>
+<li><span class="cb"></span>미루던 사과나 바로잡을 실수 하나를 먼저 꺼내기</li>
+<li><span class="cb"></span>보고 싶은 사람에게 식사를 청하는 연락 보내기</li>
+<li><span class="cb"></span>나만의 한 가지: <span class="blank"></span></li></ul>
+<div class="song"><p class="pl">함께 부르는 찬양</p><h3>오 신실하신 주 (새찬송가 393장)</h3><p>기도하기 전에 함께 찬양합니다. 기쁜 소식을 들은 날에도, 기다림이 길어지는 날에도 변함없이 함께하시는 하나님을 생각하며 부릅니다.</p><div class="ln"><b>인도자 참고</b>찬송가나 찬양 화면을 준비해 주세요. 시간이 짧으면 1절과 후렴만 불러도 좋습니다. 찬양 뒤 옆 사람이 적은 일 하나와 사람 한 명을 위해 짝을 지어 짧게 기도합니다.</div></div>
+<div class="prayer"><p class="pl">함께 드리는 기도</p><p>하나님, 오늘 우리에게 생명을 주시고 함께 살아갈 사람들을 주셔서 감사합니다. 다른 사람을 바라보느라 놓쳤던, 제 손을 붙들고 계신 주님을 보게 해 주십시오. 오늘 맡기신 일을 정직하게 감당하고 곁에 있는 한 사람을 사랑하게 해 주십시오. 기다리는 동안에도 우리를 위해 예수 그리스도를 내어 주신 주님을 신뢰하겠습니다. 예수님의 이름으로 기도합니다. 아멘.</p></div>
+<p class="next"><b>다음 모임 때</b> 적은 일 하나와 사람 한 명에게 어떤 일이 있었는지 나눕니다. 실천하지 못했더라도 괜찮습니다.</p></section>
+<footer>서산중앙성결교회 청년부 · 삶으로 드리는 예배: 소제 Ⅱ · 소그룹 성경공부 인도자용</footer></main>
+</body></html>
